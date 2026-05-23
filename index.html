@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>ROIZZIA
+</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="images/ordinateur4.jpg" alt="Logo" class="logo">
+    <div>
+        <h1>EN VENTE</h1>
+        <p>Trouver le meilleur de l'aitech comme jamais ailleur</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#produits">Produits</a>
+    <a href="#panier">Panier</a>
+    <a href="#contact">Contact</a>
+    <a href="https://facebook.com" target="_blank">Facebook</a>
+</nav>
+
+<section id="produits" class="container">
+    <h2>Nos Produits</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="images/ordinateur1.jpg" alt="Ordinateur">
+            <h3>Ordinateur Portable</h3>
+            <p class="prix">500 $ / 1 375 000 CDF</p>
+            <button onclick="ajouterAuPanier('Ordinateur Portable', 500)">Ajouter au panier</button>
+        </div>
+
+        <div class="product">
+            <img src="images/smartphone1.jpg" alt="Smartphone">
+            <h3>Smartphone</h3>
+            <p class="prix">250 $ / 687 500 CDF</p>
+            <button onclick="ajouterAuPanier('Smartphone', 250)">Ajouter au panier</button>
+        </div>
+
+        <div class="product">
+            <img src="images/accessoires1.jpg" alt="Accessoires">
+            <h3>Accessoires</h3>
+            <p class="prix">15 $ / 41 250 CDF</p>
+            <button onclick="ajouterAuPanier('Accessoires', 15)">Ajouter au panier</button>
+        </div>
+        </div
+        </div class="product">
+         <img src="images/1ordinateur.jpg" width="200px" height="200px" alt="Accessoires">
+        <h3>1ordinateur</h3>
+       <p class="prix">45 $ / 56 250 CDF</p>
+       <button onclick="ajouterAuPanier('Accessoires', 15)">Ajouter au panier</button>
+       </div>
+
+        
+
+    </div>
+</section>
+
+<section id="panier" class="container">
+    <h2> Panier</h2>
+    <ul id="listePanier"></ul>
+    <p class="total">Total : <span id="total">0</span> $</p>
+</section>
+
+<section id="contact" class="container">
+    <h2>Formulaire de commande</h2>
+
+    <form>
+        <input type="text" placeholder="Nom" required>
+        <input type="tel" placeholder="T l phone" required>
+
+        <select>
+            <option>USD</option>
+            <option>CDF</option>
+        </select>
+
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+<!-- Boutons WhatsApp et Facebook -->
+<a class="whatsapp" href="https://wa.me/243000000000" target="_blank">
+    <img src="images/WhatsApp-icon.png" alt="WhatsApp" class="social-icon">
+</a>
+
+<a href="https://facebook.com" target="_blank" class="facebook">
+    <img src="images/facebook-icon.png" alt="Facebook" class="social-icon">
+</a>
+
+<footer>
+    <p> 2025 ROIZZIA STORE UNE RACONTRE COMME JAMAIS AVEC LA TECHNOLOGIE</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
